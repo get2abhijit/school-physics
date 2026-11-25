@@ -14,7 +14,7 @@ Artifact: https://claude.ai/artifact/DWMVoKoA6wyoTqfPPQgySn (version label "v0.1
 - `src/templates-einf.js`, `src/templates-akustik.js`, `src/templates-sonne.js` — 17 templates, 12 skills, each with
   docstring (level differences, misconceptions), 3 hints + worked solution + alternative explanation.
 - `src/catalog.json` — chapters/skills with status (`notes` / `provisional` / `planned`).
-- `src/ui.html` + `build.js` → `dist/index.html` (single file, 150 KB, zero network requests).
+- `src/ui.html` + `build.js` → `index.html` (repo root) (single file, 150 KB, zero network requests).
   Views: Start, Kapitel, Üben, Wiederholen, Arbeitsblätter (student sheet + answer key, A4 print CSS), Fortschritt
   (table, export/import, delete all, problem reports).
 - Tests: `tests/engine.test.js`, `tests/generators.test.js` (500 seeds × every level × every template; canonical answer
@@ -22,7 +22,7 @@ Artifact: https://claude.ai/artifact/DWMVoKoA6wyoTqfPPQgySn (version label "v0.1
   signatures; reproducibility; golden file), `tests/e2e.browser.js` (Playwright + Chrome on the bundle).
 
 ## Test results (run in this session)
-- `node --test tests/*.test.js` → `# tests 33  # pass 33  # fail 0`
+- `node --test tests/*.test.js` → `# tests 38  # pass 38  # fail 0`
 - `NODE_PATH=/opt/npm-tools/node_modules node tests/e2e.browser.js` → `E2E: 117/117 checks passed`
   (practice flow, invalid/wrong/correct feedback, hints, reload persistence, every skill × L1–L4 answered through the real
   controls, all 6 answer types, worksheet 10 questions + 10 key entries, PDF print render, delete-all, 375 px dark mode
@@ -47,7 +47,7 @@ Artifact: https://claude.ai/artifact/DWMVoKoA6wyoTqfPPQgySn (version label "v0.1
 | Energie | – | planned | 0 | – | – | – | – | – | – | – |
 
 ## Known issues / limitations
-- Printing: claude.ai's artifact frame blocks `window.print`. Worksheets print from the downloaded `dist/index.html`
+- Printing: claude.ai's artifact frame blocks `window.print`. Worksheets print from the downloaded `index.html` (repo root)
   opened in a normal browser (Drucken → Als PDF speichern). Browser print, not a server PDF.
 - Content is mapped from the student's notes (physics.zip), not yet from the class textbook; no textbook TOC for physics
   was provided. Optik/Energie are placeholders.
