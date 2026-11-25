@@ -1,0 +1,43 @@
+{
+  "subject": "Physik",
+  "grade": 7,
+  "schoolType": "Gymnasium G9, Baden-Württemberg",
+  "firstUser": "THG Aalen (Reihenfolge der Kapitel wird in der App gewählt, nicht aus der Schule übernommen)",
+  "curriculum": "Bildungsplan 2016 BW Gymnasium Physik, Klassen 7/8 (Bildungsstandards V3.0 G9) – siehe docs/curriculum-sources.md",
+  "statusLegend": {
+    "notes": "durch die Mitschriften/Arbeitsblätter der Schülerin belegt (physics.zip)",
+    "provisional": "plausibel laut Bildungsplan/Beispielcurriculum, aber noch nicht gegen das Schulbuch geprüft",
+    "planned": "geplant, noch keine Aufgaben"
+  },
+  "chapters": [
+    {
+      "id": "einf", "order": 1, "title": "Einführung in die Physik", "status": "notes",
+      "skills": [
+        { "id": "einf.teilgebiete", "title": "Teilgebiete der Physik", "description": "Vorgänge den Teilgebieten (Mechanik, Optik, Akustik, …) zuordnen", "status": "notes", "prerequisites": [] },
+        { "id": "einf.groessen", "title": "Größen, Einheiten, Messgeräte", "description": "Physikalische Größe = Zahlenwert · Einheit; passendes Messgerät", "status": "notes", "prerequisites": [] },
+        { "id": "einf.umrechnen", "title": "Einheiten umrechnen", "description": "Länge, Masse, Zeit umrechnen (mm…km, mg…t, ms…h)", "status": "provisional", "prerequisites": ["einf.groessen"] }
+      ]
+    },
+    {
+      "id": "akustik", "order": 2, "title": "Akustik – Schall und Schwingungen", "status": "notes",
+      "skills": [
+        { "id": "ak.schallerzeugung", "title": "Schallerzeugung", "description": "Was schwingt? Lineal-Versuch; Erzeugung → Übertragung → Empfang", "status": "notes", "prerequisites": [] },
+        { "id": "ak.begriffe", "title": "Schwingungen beschreiben", "description": "Mittellage, Auslenkung, Amplitude, Periode, Schwingungsdauer, Frequenz", "status": "notes", "prerequisites": ["ak.schallerzeugung"] },
+        { "id": "ak.frequenz", "title": "Frequenz berechnen", "description": "f = n/t, f = 1/T, Einheit Hertz, Formeln umstellen", "status": "notes", "prerequisites": ["ak.begriffe", "einf.umrechnen"] },
+        { "id": "ak.diagramm", "title": "Schwingungsbilder auswerten", "description": "T und f aus s-t-Diagrammen ablesen", "status": "notes", "prerequisites": ["ak.frequenz"] },
+        { "id": "ak.oszillogramm", "title": "Oszilloskopbilder vergleichen", "description": "lauter/leiser (Amplitude), höher/tiefer (Frequenz)", "status": "notes", "prerequisites": ["ak.begriffe"] },
+        { "id": "ak.tonklang", "title": "Ton, Klang, Geräusch, Knall", "description": "Schallarten an Schwingungsbild und Beispielen erkennen", "status": "notes", "prerequisites": ["ak.begriffe"] },
+        { "id": "ak.wellen", "title": "Schallwellen", "description": "gekoppelte Oszillatoren, Längs- und Querwelle", "status": "notes", "prerequisites": ["ak.begriffe"] }
+      ]
+    },
+    {
+      "id": "sonne", "order": 3, "title": "Sonne, Mond und Licht", "status": "provisional",
+      "skills": [
+        { "id": "sm.fakten", "title": "Fakten über Sonne und Mond", "description": "Größenordnungen: Entfernungen, Umlaufzeiten, Lichtgeschwindigkeit", "status": "notes", "prerequisites": [] },
+        { "id": "sm.lichtlaufzeit", "title": "Lichtlaufzeit berechnen", "description": "Mit 300 000 km pro Sekunde Zeiten und Strecken berechnen (Dreisatz)", "status": "provisional", "prerequisites": ["sm.fakten", "einf.umrechnen"] }
+      ]
+    },
+    { "id": "optik", "order": 4, "title": "Optik (Licht, Schatten, Spiegel)", "status": "planned", "skills": [] },
+    { "id": "energie", "order": 5, "title": "Energie", "status": "planned", "skills": [] }
+  ]
+}

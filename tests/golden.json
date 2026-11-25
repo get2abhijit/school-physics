@@ -1,0 +1,368 @@
+[
+ {
+  "id": "einf.teilgebiete.zuordnen@1#20261125:L1",
+  "signature": "b1a2d4be",
+  "prompt": "Zu welchem Teilgebiet der Physik gehört dieser Vorgang?\n**„Eine Lampe leuchtet, wenn man den Schalter schließt.“**",
+  "answer": "Elektrizitätslehre"
+ },
+ {
+  "id": "einf.teilgebiete.zuordnen@1#20261125:L2",
+  "signature": "b1a2d4be",
+  "prompt": "Zu welchem Teilgebiet der Physik gehört dieser Vorgang?\n**„Eine Lampe leuchtet, wenn man den Schalter schließt.“**",
+  "answer": "Elektrizitätslehre"
+ },
+ {
+  "id": "einf.teilgebiete.zuordnen@1#20261125:L3",
+  "signature": "b1a2d4be",
+  "prompt": "Zu welchem Teilgebiet der Physik gehört dieser Vorgang?\n**„Eine Lampe leuchtet, wenn man den Schalter schließt.“**",
+  "answer": "Elektrizitätslehre"
+ },
+ {
+  "id": "einf.teilgebiete.beispiel@1#20261125:L1",
+  "signature": "4d2bf7e6",
+  "prompt": "Welcher Vorgang ist ein Beispiel für die **Elektrizitätslehre**?",
+  "answer": "Eine Sicherung unterbricht den Stromkreis."
+ },
+ {
+  "id": "einf.teilgebiete.beispiel@1#20261125:L2",
+  "signature": "4d2bf7e6",
+  "prompt": "Welcher Vorgang ist ein Beispiel für die **Elektrizitätslehre**?",
+  "answer": "Eine Sicherung unterbricht den Stromkreis."
+ },
+ {
+  "id": "einf.teilgebiete.beispiel@1#20261125:L3",
+  "signature": "4d2bf7e6",
+  "prompt": "Welcher Vorgang ist ein Beispiel für die **Elektrizitätslehre**?",
+  "answer": "Eine Sicherung unterbricht den Stromkreis."
+ },
+ {
+  "id": "einf.teilgebiete.beispiel@1#20261125:L4",
+  "signature": "4d2bf7e6",
+  "prompt": "Welcher Vorgang gehört **nicht** zur Elektrizitätslehre?",
+  "answer": "Ein Magnet hält einen Zettel am Kühlschrank."
+ },
+ {
+  "id": "einf.groessen.zuordnen@1#20261125:L1",
+  "signature": "5a1223e1",
+  "prompt": "In welcher Einheit misst man die **Zeit**?",
+  "answer": "Sekunde (s)"
+ },
+ {
+  "id": "einf.groessen.zuordnen@1#20261125:L2",
+  "signature": "5a1223e1",
+  "prompt": "Mit welchem Messgerät bestimmt man die **Zeit**?",
+  "answer": "Stoppuhr"
+ },
+ {
+  "id": "einf.groessen.zuordnen@1#20261125:L3",
+  "signature": "5a1223e1",
+  "prompt": "Ordne jeder Größe ihre Einheit zu.",
+  "answer": "Länge: Meter (m); Masse: Kilogramm (kg); Temperatur: Grad Celsius (°C)"
+ },
+ {
+  "id": "einf.groessen.zuordnen@1#20261125:L4",
+  "signature": "5a1223e1",
+  "prompt": "In welchem Satz passt die **Einheit nicht** zur Größe?",
+  "answer": "Die Pause dauert 15 m."
+ },
+ {
+  "id": "einf.umrechnen.einheit@1#20261125:L1",
+  "signature": "69b35197",
+  "prompt": "Rechne um: **4 km = ? m**",
+  "answer": "4000 m"
+ },
+ {
+  "id": "einf.umrechnen.einheit@1#20261125:L2",
+  "signature": "d68e607c",
+  "prompt": "Rechne um: **425 g = ? kg**",
+  "answer": "0,425 kg"
+ },
+ {
+  "id": "einf.umrechnen.einheit@1#20261125:L3",
+  "signature": "bbbef30d",
+  "prompt": "Rechne um: **3,1 h = ? s**",
+  "answer": "11 160 s"
+ },
+ {
+  "id": "einf.umrechnen.einheit@1#20261125:L4",
+  "signature": "f2ccd5c7",
+  "prompt": "Rechne um und fasse zusammen:\n**3 min 50 s = ? s**",
+  "answer": "230 s"
+ },
+ {
+  "id": "ak.erzeugung.quelle@1#20261125:L1",
+  "signature": "72f89c60",
+  "prompt": "Was **schwingt**, wenn bei einem Klavier ein Ton entsteht?",
+  "answer": "die Saite"
+ },
+ {
+  "id": "ak.erzeugung.quelle@1#20261125:L2",
+  "signature": "72f89c60",
+  "prompt": "Was **schwingt**, wenn bei einem Klavier ein Ton entsteht?",
+  "answer": "die Saite"
+ },
+ {
+  "id": "ak.erzeugung.lineal@1#20261125:L2",
+  "signature": "51681a2e",
+  "prompt": "Lineal-Versuch: Der schwingende Teil des Lineals wird **kürzer** gemacht.\nWas hörst du?",
+  "answer": "Der Ton wird höher."
+ },
+ {
+  "id": "ak.erzeugung.lineal@1#20261125:L3",
+  "signature": "51681a2e",
+  "prompt": "Lineal-Versuch: Der schwingende Teil des Lineals wird **kürzer** gemacht.\nKreuze **alle** richtigen Aussagen an.",
+  "answer": "Der Ton wird höher.; Die Schwingung wird schneller.; Die Frequenz ändert sich."
+ },
+ {
+  "id": "ak.erzeugung.kette@1#20261125:L3",
+  "signature": "15089f73",
+  "prompt": "Bringe die Schritte in die richtige Reihenfolge (Schallerzeugung → Schallübertragung → Schallempfang).",
+  "answer": "Die Gitarrensaite schwingt. → Die Luftteilchen geben die Schwingung weiter. → Das Trommelfell im Ohr schwingt mit."
+ },
+ {
+  "id": "ak.erzeugung.kette@1#20261125:L4",
+  "signature": "15089f73",
+  "prompt": "Bringe die Schritte in die richtige Reihenfolge (Schallerzeugung → Schallübertragung → Schallempfang).",
+  "answer": "Die Gitarrensaite schwingt. → Die Luftteilchen geben die Schwingung weiter. → Das Trommelfell im Ohr schwingt mit. → Wir nehmen einen Ton wahr."
+ },
+ {
+  "id": "ak.begriffe.definition@1#20261125:L1",
+  "signature": "dd113476",
+  "prompt": "Welcher Fachbegriff passt?\n**„größte (maximale) Auslenkung“**",
+  "answer": "Amplitude"
+ },
+ {
+  "id": "ak.begriffe.definition@1#20261125:L2",
+  "signature": "dd113476",
+  "prompt": "Was bedeutet der Begriff **Amplitude**?",
+  "answer": "größte (maximale) Auslenkung"
+ },
+ {
+  "id": "ak.begriffe.definition@1#20261125:L3",
+  "signature": "dd113476",
+  "prompt": "Ordne jedem Begriff die richtige Bedeutung zu.",
+  "answer": "Auslenkung: Abstand des schwingenden Körpers von der Mittellage; Schwingungsdauer (Periodendauer) T: Zeit für eine vollständige Schwingung; Frequenz f: Anzahl der Schwingungen pro Zeit"
+ },
+ {
+  "id": "ak.begriffe.diagramm@1#20261125:L2",
+  "signature": "d2e62255",
+  "prompt": "Lies die **Amplitude** der Schwingung im Diagramm ab.",
+  "answer": "2 cm"
+ },
+ {
+  "id": "ak.begriffe.diagramm@1#20261125:L3",
+  "signature": "d2e62255",
+  "prompt": "Lies die **Auslenkung** s zum Zeitpunkt t = 7 s ab. (Unterhalb der Mittellage ist s negativ.)",
+  "answer": "−2 cm"
+ },
+ {
+  "id": "ak.begriffe.diagramm@1#20261125:L4",
+  "signature": "d2e62255",
+  "prompt": "Bei einer Schwingung beträgt der Abstand zwischen dem **höchsten** und dem **tiefsten** Punkt 4 cm. Wie groß ist die Amplitude?",
+  "answer": "2 cm"
+ },
+ {
+  "id": "ak.frequenz.berechnen@2#20261125:L1",
+  "signature": "4b24e7c4",
+  "prompt": "Ein Körper an einer Schraubenfeder macht **20 vollständige Schwingungen** in **10 s**.\nBerechne die Frequenz f in Hz.",
+  "answer": "2 Hz"
+ },
+ {
+  "id": "ak.frequenz.berechnen@2#20261125:L2",
+  "signature": "5b7e995",
+  "prompt": "Eine Schaukel macht **8 vollständige Schwingungen** in **20 s**.\nBerechne die Frequenz f in Hz.",
+  "answer": "0,4 Hz"
+ },
+ {
+  "id": "ak.frequenz.berechnen@2#20261125:L3",
+  "signature": "5e831468",
+  "prompt": "Eine Stimmgabel macht **54 vollständige Schwingungen** in **0,4 s**.\nBerechne die Frequenz f in Hz.",
+  "answer": "135 Hz"
+ },
+ {
+  "id": "ak.frequenz.berechnen@2#20261125:L4",
+  "signature": "b5e54c49",
+  "prompt": "Eine Stimmgabel macht **1320 vollständige Schwingungen** in **1,5 s**.\nBerechne die Frequenz f in Hz.",
+  "answer": "880 Hz"
+ },
+ {
+  "id": "ak.frequenz.umkehren@2#20261125:L2",
+  "signature": "1e153ce4",
+  "prompt": "Ein Körper schwingt mit **0,4 Hz**. Wie viele Schwingungen macht er in **20 s**?",
+  "answer": "8"
+ },
+ {
+  "id": "ak.frequenz.umkehren@2#20261125:L3",
+  "signature": "e686ba7c",
+  "prompt": "Ein Körper schwingt mit **135 Hz**. Wie viele Schwingungen macht er in **0,4 s**?",
+  "answer": "54"
+ },
+ {
+  "id": "ak.frequenz.umkehren@2#20261125:L4",
+  "signature": "62c27df4",
+  "prompt": "Ein Körper schwingt mit **880 Hz**. Wie viele Schwingungen macht er in **1,5 s**?",
+  "answer": "1320"
+ },
+ {
+  "id": "ak.frequenz.periode@2#20261125:L2",
+  "signature": "bd11b695",
+  "prompt": "Die Schwingungsdauer beträgt **T = 0,125 s**. Berechne die Frequenz f in Hz.",
+  "answer": "8 Hz"
+ },
+ {
+  "id": "ak.frequenz.periode@2#20261125:L3",
+  "signature": "824f7658",
+  "prompt": "Die Schwingungsdauer beträgt **T = 0,01 s**. Berechne die Frequenz f in Hz.",
+  "answer": "100 Hz"
+ },
+ {
+  "id": "ak.frequenz.periode@2#20261125:L4",
+  "signature": "406937f5",
+  "prompt": "Die Schwingungsdauer beträgt **T = 0,064 s**. Berechne die Frequenz f in Hz.",
+  "answer": "15,625 Hz"
+ },
+ {
+  "id": "ak.frequenz.formel@1#20261125:L3",
+  "signature": "a6d8b959",
+  "prompt": "Stelle die Formel **f = [[frac:n|t]]** nach **t** um.\nSchreibweise: a/b für „a geteilt durch b“, a*b für „a mal b“.",
+  "answer": "t = n : f"
+ },
+ {
+  "id": "ak.frequenz.formel@1#20261125:L4",
+  "signature": "a4d8b633",
+  "prompt": "Stelle die Formel **f = [[frac:1|T]]** nach **T** um.\nSchreibweise: a/b für „a geteilt durch b“, a*b für „a mal b“.",
+  "answer": "T = 1 : f"
+ },
+ {
+  "id": "ak.diagramm.ablesen@2#20261125:L1",
+  "signature": "c5aae7db",
+  "prompt": "Lies die **Schwingungsdauer T** aus dem Diagramm ab. Die Zeitachse ist in s beschriftet.",
+  "answer": "3 s"
+ },
+ {
+  "id": "ak.diagramm.ablesen@2#20261125:L2",
+  "signature": "132f5c76",
+  "prompt": "Bestimme aus dem Diagramm die **Frequenz f** in Hz. Die Zeitachse ist in s beschriftet.",
+  "answer": "0,25 Hz"
+ },
+ {
+  "id": "ak.diagramm.ablesen@2#20261125:L3",
+  "signature": "772fff3e",
+  "prompt": "Bestimme aus dem Diagramm die **Frequenz f** in Hz. Die Zeitachse ist in s beschriftet.",
+  "answer": "1,25 Hz"
+ },
+ {
+  "id": "ak.diagramm.ablesen@2#20261125:L4",
+  "signature": "2223edcd",
+  "prompt": "Lies T aus dem Diagramm ab (Zeitachse in s). Wie viele Schwingungen macht der Körper in **1 Minute**?",
+  "answer": "20"
+ },
+ {
+  "id": "ak.oszillogramm.vergleich@1#20261125:L1",
+  "signature": "5be0b2e8",
+  "prompt": "Vergleiche Bild B mit Bild A (gleicher Maßstab). Ist der Ton in Bild B lauter oder leiser, höher oder tiefer?",
+  "answer": "Lautstärke: leiser; Tonhöhe: gleich hoch"
+ },
+ {
+  "id": "ak.oszillogramm.vergleich@1#20261125:L2",
+  "signature": "188aaaf4",
+  "prompt": "Vergleiche Bild B mit Bild A (gleicher Maßstab). Ist der Ton in Bild B lauter oder leiser, höher oder tiefer?",
+  "answer": "Lautstärke: leiser; Tonhöhe: tiefer"
+ },
+ {
+  "id": "ak.oszillogramm.vergleich@1#20261125:L3",
+  "signature": "188aaaf4",
+  "prompt": "Vergleiche Bild B mit Bild A (gleicher Maßstab). Ist der Ton in Bild B lauter oder leiser, höher oder tiefer?",
+  "answer": "Lautstärke: leiser; Tonhöhe: tiefer"
+ },
+ {
+  "id": "ak.oszillogramm.vergleich@1#20261125:L4",
+  "signature": "188aaaf4",
+  "prompt": "Gesucht ist ein Ton, der **leiser** und **tiefer** ist als der Ausgangston in Bild A. Welches Bild passt?",
+  "answer": "Bild mit leiser, tiefer"
+ },
+ {
+  "id": "ak.tonklang.erkennen@1#20261125:L1",
+  "signature": "813f31e5",
+  "prompt": "Welche Schallart zeigt dieses Schwingungsbild?",
+  "answer": "Klang"
+ },
+ {
+  "id": "ak.tonklang.erkennen@1#20261125:L2",
+  "signature": "813f31e5",
+  "prompt": "Welche Schallart wird beschrieben?\n**„Überlagerung mehrerer Töne – das Schwingungsbild wiederholt sich regelmäßig“**",
+  "answer": "Klang"
+ },
+ {
+  "id": "ak.tonklang.erkennen@1#20261125:L3",
+  "signature": "813f31e5",
+  "prompt": "Welche Schallart erzeugt eine gesungene Note?",
+  "answer": "Klang"
+ },
+ {
+  "id": "ak.tonklang.erkennen@1#20261125:L4",
+  "signature": "813f31e5",
+  "prompt": "Kreuze **alle** richtigen Aussagen an.",
+  "answer": "Ein reiner Ton hat die Form einer Sinuskurve.; Ein Klang ist eine Überlagerung mehrerer Töne.; Bei einem Knall ist die Amplitude am Anfang groß und nimmt schnell ab."
+ },
+ {
+  "id": "ak.wellen.art@1#20261125:L1",
+  "signature": "7a6c688a",
+  "prompt": "Welche Art von Welle liegt vor?\n**Die Teilchen schwingen **in** Ausbreitungsrichtung (längs) hin und her.**",
+  "answer": "Längswelle (Longitudinalwelle)"
+ },
+ {
+  "id": "ak.wellen.art@1#20261125:L2",
+  "signature": "cf0d4055",
+  "prompt": "Welche Art von Welle liegt vor?\n**Ein langes Seil wird an einem Ende schnell auf und ab bewegt.**",
+  "answer": "Querwelle (Transversalwelle)"
+ },
+ {
+  "id": "ak.wellen.art@1#20261125:L3",
+  "signature": "cf0d4055",
+  "prompt": "Kreuze **alle** richtigen Aussagen über Schallwellen an.",
+  "answer": "Schallwellen in Luft sind Längswellen.; Bei einer Welle wird die Schwingung von Teilchen zu Teilchen weitergereicht.; In der Luft entstehen durch Schall Dichteschwankungen."
+ },
+ {
+  "id": "ak.wellen.art@1#20261125:L4",
+  "signature": "cf0d4055",
+  "prompt": "Bringe die Schritte der Schallausbreitung in die richtige Reihenfolge.",
+  "answer": "Die Stimmgabel schwingt. → Sie stößt benachbarte Luftteilchen an. → Jedes Teilchen reicht die Schwingung an das nächste weiter (gekoppelte Oszillatoren). → Es entstehen Dichteschwankungen in der Luft, die sich ausbreiten. → Die Schwingung erreicht das Ohr."
+ },
+ {
+  "id": "sm.fakten.quiz@1#20261125:L1",
+  "signature": "7ed59725",
+  "prompt": "Wie lange dauert eine Drehung der Erde um sich selbst?",
+  "answer": "etwa 1 Tag (24 Stunden)"
+ },
+ {
+  "id": "sm.fakten.quiz@1#20261125:L2",
+  "signature": "a96ad1a1",
+  "prompt": "Wie weit ist der Mond im Mittel von der Erde entfernt?",
+  "answer": "etwa 384 400 km"
+ },
+ {
+  "id": "sm.fakten.quiz@1#20261125:L3",
+  "signature": "a8b50a4d",
+  "prompt": "Wie heiß ist die Oberfläche der Sonne ungefähr?",
+  "answer": "etwa 5 500 bis 6 000 °C"
+ },
+ {
+  "id": "sm.licht.laufzeit@1#20261125:L2",
+  "signature": "140e7d84",
+  "prompt": "Wie lange braucht Licht für eine Strecke von **2 700 000 km**? Gib die Zeit in Sekunden an.",
+  "answer": "9 s"
+ },
+ {
+  "id": "sm.licht.laufzeit@1#20261125:L3",
+  "signature": "27dc893b",
+  "prompt": "Wie lange braucht Licht für eine Strecke von **108 200 000 km**? Gib die Zeit in Sekunden an, gerundet auf ganze Sekunden.",
+  "answer": "361 s"
+ },
+ {
+  "id": "sm.licht.laufzeit@1#20261125:L4",
+  "signature": "703d0ba6",
+  "prompt": "Ein Funksignal (es ist so schnell wie Licht, 300 000 km pro s) braucht von einer Raumsonde bis zur Erde **7 Minuten**. Wie weit ist die Sonde entfernt? Gib die Strecke in km an.",
+  "answer": "126 000 000 km"
+ }
+]

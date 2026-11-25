@@ -1,0 +1,8 @@
+{
+  "name": "school-physics",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Offline physics practice app for Grade 7 (G9, Baden-Württemberg)",
+  "scripts": { "build": "node build.js", "test": "node --test tests/*.test.js" },
+  "license": "UNLICENSED"
+}
