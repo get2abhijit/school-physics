@@ -1136,7 +1136,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   const MUSIC = [110, 220, 262, 330, 392, 440, 523, 880]; // everyday tone frequencies in Hz (a' = 440 Hz)
   /** Shared generator: n oscillations in t <unit>. The level controls difficulty, never the unit. */
   function freqCase(rng, level) {
-    const w = level === 1 ? [0.5, 0.3] : level === 2 ? [0.35, 0.35] : [0.3, 0.4]; // P(s), P(ms); the rest is min
+    const w = level === 1 ? [0.65, 0.15] : level === 2 ? [0.6, 0.2] : [0.55, 0.25]; // P(s), P(ms); the rest is min (seconds dominate)
     const r = rng.next(); const unit = r < w[0] ? 's' : r < w[0] + w[1] ? 'ms' : 'min';
     for (let k = 0; k < 40; k++) {
       let n, t;
@@ -1245,7 +1245,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
     id: 'ak.frequenz.periode', version: 2, skillId: 'ak.frequenz', levels: [2, 3, 4],
     doc: 'f = 1/T and T = 1/f. Direction (T->f or f->T) and unit (s or ms) are drawn independently at every level. L2: round values (T = 0,25 s; T = 4 ms). L3: decimals (T = 2,5 ms; f = 1,25 Hz). L4: finer values (T = 0,32 ms = 3125 Hz). Misconceptions: f = T, forgetting ms -> s, answer given in the wrong unit.',
     params(rng, level) {
-      const dir = rng.pick(['Tf', 'fT']), unit = rng.pick(['s', 'ms']);
+      const dir = rng.pick(['Tf', 'fT']), unit = rng.next() < 0.7 ? 's' : 'ms';
       const v = String(rng.pick(PER[dir][unit][level]));
       const ans = dir === 'Tf' ? F(1).div(F(v).mul(TU[unit])) : F(1).div(F(v)).div(TU[unit]);
       if (!ans.isTerminating(3)) return null;
@@ -1317,7 +1317,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
     id: 'ak.diagramm.ablesen', version: 2, skillId: 'ak.diagramm', levels: [1, 2, 3, 4],
     doc: 'Read period / frequency from generated s-t diagrams whose time axis is in s or ms (drawn independently of the level). L1: read T in the axis unit. L2: f from T with round values. L3: f from T with decimal values and finer grid (T = 2,5 ms, 1,25 s). L4: number of oscillations in 1 min (axis in s) or in 100 ms (axis in ms). Misconceptions: half period read as T; f = T; forgetting to convert ms; 60 · T instead of 60 : T.',
     params(rng, level) {
-      const unit = rng.pick(['s', 'ms']); const [T, tick] = rng.pick(GR[unit][level]);
+      const unit = rng.next() < 0.7 ? 's' : 'ms'; const [T, tick] = rng.pick(GR[unit][level]);
       return { mode: GR_MODE[level], unit, T, tick, A: rng.int(2, 4) };
     },
     canonical: p => JSON.stringify(p),

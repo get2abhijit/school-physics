@@ -93,8 +93,8 @@ for (const id of ['ak.frequenz.berechnen', 'ak.frequenz.umkehren', 'ak.frequenz.
         if (id === 'ak.diagramm.ablesen') { if (/t in ms/.test(txt)) seen.ms++; else seen.s++; continue; } // axis unit
         if (/\bms\b/.test(txt)) seen.ms++; else if (/\bmin\b|Minute/.test(txt)) seen.min++; else seen.s++;
       }
-      assert.ok(seen.s > N * 0.1, `${id} L${level}: seconds too rare ${JSON.stringify(seen)}`);
-      assert.ok(seen.ms > N * 0.1, `${id} L${level}: ms too rare ${JSON.stringify(seen)}`);
+      assert.ok(seen.s > N * 0.4 && seen.s > seen.ms, `${id} L${level}: seconds too rare ${JSON.stringify(seen)}`);
+      assert.ok(seen.ms > N * 0.07, `${id} L${level}: ms too rare ${JSON.stringify(seen)}`);
     }
   });
 }
